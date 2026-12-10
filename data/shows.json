@@ -78,6 +78,13 @@
       "time": "7:00 PM",
       "venue": "Memoir Wedgewood Houston",
       "city": "Nashville, TN"
+    },
+    {
+      "ticket_label": "FREE",
+      "date": "2026-12-12",
+      "time": "2:00 PM",
+      "venue": "John Daly's",
+      "city": "Nashville, TN"
     }
   ]
 }
