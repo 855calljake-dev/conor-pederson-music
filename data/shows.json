@@ -85,6 +85,13 @@
       "time": "2:00 PM",
       "venue": "John Daly's",
       "city": "Nashville, TN"
+    },
+    {
+      "ticket_label": "FREE",
+      "date": "2026-12-19",
+      "time": "2:00 PM",
+      "venue": "John Daly's",
+      "city": "Nashville, TN"
     }
   ]
 }
