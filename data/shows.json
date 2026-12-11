@@ -99,6 +99,13 @@
       "time": "2:00 PM",
       "venue": "Crawdaddy's Grill and Banyan Bar",
       "city": "Jensen Beach, FL"
+    },
+    {
+      "ticket_label": "FREE",
+      "date": "2026-01-29",
+      "time": "6:00 PM",
+      "venue": "Mai Tiki Restaurant & Bar",
+      "city": "Stuart, FL"
     }
   ]
 }
