@@ -92,6 +92,13 @@
       "time": "2:00 PM",
       "venue": "John Daly's",
       "city": "Nashville, TN"
+    },
+    {
+      "ticket_label": "FREE",
+      "date": "2027-01-31",
+      "time": "2:00 PM",
+      "venue": "Crawdaddy's Grill and Banyan Bar",
+      "city": "Jensen Beach, FL"
     }
   ]
 }
