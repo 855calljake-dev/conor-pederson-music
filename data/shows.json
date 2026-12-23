@@ -106,6 +106,13 @@
       "time": "6:00 PM",
       "venue": "Mai Tiki Restaurant & Bar",
       "city": "Stuart, FL"
+    },
+    {
+      "ticket_label": "FREE",
+      "date": "2027-01-24",
+      "time": "11:00 AM",
+      "venue": "Gray's on Main",
+      "city": "Franklin, TN"
     }
   ]
 }
